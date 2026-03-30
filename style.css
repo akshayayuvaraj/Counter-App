@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+.container{
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px 60px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    color: white;
+}
+h1{
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+h2{
+    font-size: 70px;
+    margin: 20px  0;
+    transition: all 0.3s ease;
+}
+.buttons{
+     display: flex;
+     justify-content: center;
+     gap: 15px;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+#increase{
+    background: #00c9a7;
+    color: white;
+}
+#decrease{
+    background: #ff6b6b;
+    color: white;
+}
+#reset{
+    background: #feca57;
+    color: black;
+}
+button :hover{
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+button :active{
+    transform: scale(0.95);
+}
+@media(max-width:500px){
+    .container{
+        padding: 30px;
+    }
+    h2{
+        font-size: 50px;
+    }
+    button{
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+}
